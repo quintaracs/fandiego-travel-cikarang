@@ -1,0 +1,6 @@
+{
+  "name": "Fandiego Travel Cikarang",
+  "description": "Biro perjalanan ibadah Umrah, Haji Plus, dan Wisata Halal resmi di Cikarang — bagian dari PT Wisata Hati Universal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

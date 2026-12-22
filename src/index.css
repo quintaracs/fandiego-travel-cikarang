@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Calibri", "Carlito", "Candara", "Segoe UI", Arial, sans-serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  /* Nuansa Putih, Abu-abu, dan Kuning Elegan */
+  --color-canvas: #ffffff;
+  --color-surface: #f4f5f6;
+  --color-surface-subtle: #eef0f2;
+  --color-border-hairline: #dfe3e7;
+  --color-ink: #1e2226;
+  --color-ink-muted: #596169;
+  --color-ink-subtle: #788088;
+  --color-accent: #d49b12;
+  --color-accent-bright: #eab308;
+  --color-accent-soft: #fcf6e4;
+  --color-accent-ink: #8a6200;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: var(--color-ink);
+    background-color: var(--color-canvas);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  button,
+  a {
+    cursor: pointer;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes testimonialEnter {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-testimonial-enter {
+  animation: testimonialEnter 420ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes testimonialProgress {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+.animate-testimonial-progress {
+  transform-origin: left center;
+  animation: testimonialProgress 6500ms linear forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
